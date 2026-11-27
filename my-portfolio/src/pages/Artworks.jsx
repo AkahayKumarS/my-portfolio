@@ -52,6 +52,22 @@ const artworks = [
       "A striking artwork of MS Dhoni, showcasing his calm demeanor and legendary cricketing legacy.",
     category: "Portrait",
   },
+  {
+    id: 7,
+    title: "Dr. Vishnuvardhan",
+    image: "/img/artworks/Vishnuvardhan.jpeg",
+    description:
+      "A beautiful canvas portrait of legendary Kannada actor Dr. Vishnuvardhan, capturing his iconic personality, charismatic expression, and timeless screen presence through intricate detailing and vibrant colours.",
+    category: "Canvas Painting",
+  },
+  {
+    id: 8,
+    title: "Lord Krishna",
+    image: "/img/artworks/ShriKrishna.jpeg",
+    description:
+      "A divine wall painting of Lord Krishna playing his enchanting flute alongside a sacred cow, beautifully portraying his divine charm, spiritual grace, and timeless connection with nature.",
+    category: "Wall Painting",
+  },
 ];
 
 const categories = ["All", ...new Set(artworks.map((art) => art.category))];
