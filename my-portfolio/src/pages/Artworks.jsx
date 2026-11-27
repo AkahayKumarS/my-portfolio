@@ -14,19 +14,19 @@ const artworks = [
   },
   {
     id: 2,
+    title: "Dr. Vishnuvardhan",
+    image: "/img/artworks/Vishnuvardhan.jpeg",
+    description:
+      "A beautiful canvas portrait of legendary Kannada actor Dr. Vishnuvardhan, capturing his iconic personality, charismatic expression, and timeless screen presence through intricate detailing and vibrant colours.",
+    category: "Canvas Painting",
+  },
+  {
+    id: 3,
     title: "Thalapathy Vijay",
     image: "/img/artworks/Thalapathy.jpeg",
     description:
       "A powerful portrayal of Thalapathy Vijay, highlighting his charm, legendary screen presence.",
     category: "Portrait",
-  },
-  {
-    id: 3,
-    title: "Golden Sunset Serenity",
-    image: "/img/artworks/sunsetart.jpeg",
-    description:
-      "A breathtaking painting of a sunset, blending warm hues to create a peaceful and mesmerizing scene.",
-    category: "Canvas Painting",
   },
   {
     id: 4,
@@ -54,19 +54,19 @@ const artworks = [
   },
   {
     id: 7,
-    title: "Dr. Vishnuvardhan",
-    image: "/img/artworks/Vishnuvardhan.jpeg",
-    description:
-      "A beautiful canvas portrait of legendary Kannada actor Dr. Vishnuvardhan, capturing his iconic personality, charismatic expression, and timeless screen presence through intricate detailing and vibrant colours.",
-    category: "Canvas Painting",
-  },
-  {
-    id: 8,
     title: "Lord Krishna",
     image: "/img/artworks/ShriKrishna.jpeg",
     description:
       "A divine wall painting of Lord Krishna playing his enchanting flute alongside a sacred cow, beautifully portraying his divine charm, spiritual grace, and timeless connection with nature.",
     category: "Wall Painting",
+  },
+  {
+    id: 8,
+    title: "Golden Sunset Serenity",
+    image: "/img/artworks/sunsetart.jpeg",
+    description:
+      "A breathtaking painting of a sunset, blending warm hues to create a peaceful and mesmerizing scene.",
+    category: "Canvas Painting",
   },
 ];
 
